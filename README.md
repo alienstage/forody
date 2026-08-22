@@ -10,7 +10,7 @@
 <p align="center"><b>˗ˏˋ ★ INTJ ˑ Socially Awkward ˑ AUDHD ★ ˎˊ˗</b>
   
  <p align="center"><i>i block and hide freely | single | flambae's #1 babe</i></p>
-<p align="center"><a href="https://spicynsavory.atabook.org/"> SIGN ATA </a> ★ <a href="https://snoboots.carrd.co/"> MY CARRD </a>
+<p align="center"><a href="https://spicynsavory.atabook.org/"> SIGN ATA </a> ★ <a href="https://spitfiree.carrd.co/"> MY CARRD </a>
 </p>
 
 ---
